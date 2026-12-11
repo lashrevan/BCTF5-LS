@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Lesson1/Lesson1.csproj" />
+  <Project Path="Lesson2/Lesson2.csproj" Id="02c46e29-1767-4893-8bc0-654e96613f6b" />
+</Solution>
